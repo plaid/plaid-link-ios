@@ -17,13 +17,13 @@
 	<key>CFBundlePackageType</key>
 	<string>FMWK</string>
 	<key>CFBundleShortVersionString</key>
-	<string>7.4.0</string>
+	<string>7.5.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>MacOSX</string>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4346.1794513230</string>
+	<string>4370.1796141989</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -47,9 +47,9 @@
 	<key>SCMBuildBranch</key>
 	<string>HEAD</string>
 	<key>SCMBuildNumber</key>
-	<string>1794513230</string>
+	<string>1796141989</string>
 	<key>SCMBuildRevision</key>
-	<string>99fb67ab3</string>
+	<string>c45bc514c</string>
 	<key>UIDeviceFamily</key>
 	<array>
 		<integer>2</integer>

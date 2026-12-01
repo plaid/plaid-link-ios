@@ -1,5 +1,19 @@
 # RELEASES
 
+## LinkKit 7.5.0 - 2026-12-01
+### Requirements
+
+| Name | Version |
+|------|---------|
+| Xcode | >= 16.1.0 |
+| iOS | >= 15.0 |
+| Swift | >= 5.10 |
+
+### Changes
+
+- Add support for password manager.
+- Accessibility Updates.
+
 ## LinkKit 7.4.0 - 2026-11-11
 ### Requirements
 
