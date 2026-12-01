@@ -1,5 +1,17 @@
 # RELEASES
 
+## LinkKit 6.5.10 - 2026-12-01
+### Requirements
+
+| Name | Version |
+|------|---------|
+| Xcode | >= 16.1.0 |
+| iOS | >= 14.0 |
+
+### Changes
+
+– Fix an issue that prevented apps from launching on the iOS 18.4 and 18.5 simulators.
+
 ## LinkKit 6.5.9 - 2026-12-01
 ### Requirements
 
