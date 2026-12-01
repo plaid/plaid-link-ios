@@ -1,5 +1,17 @@
 # RELEASES
 
+## LinkKit 6.5.9 - 2026-12-01
+### Requirements
+
+| Name | Version |
+|------|---------|
+| Xcode | >= 16.1.0 |
+| iOS | >= 14.0 |
+
+### Changes
+
+– Improvements to the credentials entry experience.
+
 ## LinkKit 6.5.8 - 2026-11-10
 ### Requirements
 
